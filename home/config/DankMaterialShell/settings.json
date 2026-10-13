@@ -134,6 +134,8 @@
   },
   "notepadUseMonospace": false,
   "notepadFontFamily": "Iosevka Nerd Font Mono",
+  "soundNewNotification": false,
+  "soundPluggedIn": false,
   "batteryChargeLimit": 85,
   "fadeToLockEnabled": false,
   "matugenTemplateHyprland": false,
