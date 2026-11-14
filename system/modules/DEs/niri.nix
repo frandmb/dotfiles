@@ -27,15 +27,15 @@
       enable = true;
     };
 
-    programs.dms-shell = {
+    programs.dux-shell = {
       enable = true;
       systemd = {
         enable = true;
         restartIfChanged = true;
       };
     };
-    programs.dsearch.enable = true;
-    services.displayManager.dms-greeter = {
+    programs.dux-search.enable = true;
+    services.displayManager.dux-greeter = {
       enable = true;
       compositor.name = "niri";
     };
