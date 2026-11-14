@@ -5,6 +5,9 @@ build host:
 rebuild:
   nixos-rebuild switch --flake .#$HOSTNAME --impure --accept-flake-config
 
+rebuild-boot:
+  nixos-rebuild boot --flake .#$HOSTNAME --impure --accept-flake-config
+
 build-home:
   home-manager switch --flake . --impure
 
@@ -25,6 +28,3 @@ cleanup:
 enroll-key:
 	systemd-cryptenroll --tpm2-device=auto --tpm2-pcrs=0 /dev/nvme1n1p2
 
-# Setup Nvidia CDI hook, requires cdi_spec_dirs = ["/tmp/cdi"] on container runtime conf
-setup-cdi:
-	setup-nvidia-cdi --output=/tmp/cdi/nvidia.yaml
