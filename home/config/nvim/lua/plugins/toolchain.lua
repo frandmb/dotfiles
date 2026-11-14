@@ -8,6 +8,14 @@ return {
     },
   },
   {
+    "mfussenegger/nvim-lint",
+    opts = {
+      linters_by_ft = {
+        nix = {},
+      },
+    },
+  },
+  {
     "neovim/nvim-lspconfig",
     opts = {
       servers = {
@@ -47,6 +55,13 @@ return {
           nixpkgs = {
             expr = "import <nixpkgs> { }",
           },
+        },
+        nil_ls = {
+          mason = false,
+        },
+        statix = {
+          enabled = false,
+          mason = false,
         },
       },
       setup = {
