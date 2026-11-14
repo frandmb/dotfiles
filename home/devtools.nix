@@ -27,13 +27,13 @@ in {
 
     helix
 
-    deno
-    nodejs_22
+    nodejs_24
     corepack_24
 
     # Nix language tools
     alejandra
     nixd
+    nil
 
     # Lua language tools
     stylua
