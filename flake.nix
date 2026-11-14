@@ -1,12 +1,5 @@
 {
-  description = "My Nix Flake";
-  nixConfig = {
-    substituters = [
-      "https://nix-community.cachix.org"
-      "https://cache.nixos.org"
-      "https://cache.nixos-cuda.org"
-    ];
-  };
+  description = "Base Nix Flakes";
   inputs = {
     nixpkgs = {
       url = "github:nixos/nixpkgs/nixos-unstable";
