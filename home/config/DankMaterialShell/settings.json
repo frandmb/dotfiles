@@ -385,5 +385,11 @@
   "springBounce": 0,
   "reduceMotion": true,
   "enableRippleEffects": false,
-  "motionEffect": 0
+  "motionEffect": 0,
+  "niriLayoutRadiusOverride": 0,
+  "fixedRadius": 16,
+  "mouseAccelProfile": "flat",
+  "touchpadAccelProfile": "flat",
+  "touchpadAccelSpeed": 0,
+  "mouseAccelSpeed": 0
 }
