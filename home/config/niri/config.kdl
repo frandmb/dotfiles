@@ -502,12 +502,6 @@ binds {
 
     Mod+W { toggle-column-tabbed-display; }
 
-    Mod+Shift+S { 
-		  spawn "dms" "screenshot";
-	  }
-    Ctrl+Mod+Shift+S { screenshot-screen; }
-    Alt+Mod+Shift+S { screenshot-window; }
-
     Print { screenshot; }
     Ctrl+Print { screenshot-screen; }
     Alt+Print { screenshot-window; }
