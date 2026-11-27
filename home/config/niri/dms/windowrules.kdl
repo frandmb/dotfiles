@@ -7,6 +7,12 @@ window-rule {
     open-floating true
 }
 
+// @id=wr_1795783048163761707 @name=Bitwarden
+window-rule {
+    match app-id="^brave-.*-Default$"
+    open-floating true
+}
+
 // @id=dms-window-opaque @name=DMS Window Opaque
 window-rule {
     match app-id="^(dev\\.duxlabs\\.shell|com\\.danklinux\\.dms)$"
